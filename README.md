@@ -2,6 +2,10 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0F172A&height=100&section=header" />
 </div>
 
+<div style="max-width: 800px; margin: 0 auto; padding: 0 20px;">
+
+<br>
+
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=28&duration=3000&pause=800&color=D4E5FE&center=true&vCenter=true&width=400&lines=Hello+World!;I'm+vxyzview" alt="Greeting" />
 </div>
@@ -10,19 +14,19 @@
   <em>Passionate about kernel development and system programming</em>
 </p>
 
-<br>
+<br><br>
 
 <div align="center">
   <img height="150" src="https://github-stats-alpha.vercel.app/api?username=vxyzview&cc=0F172A&tc=D4E5FE&ic=D4E5FE&bc=0F172A" alt="GitHub Stats" />
 </div>
 
-<br>
+<br><br>
 
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&color=94A3B8&center=true&width=200&lines=About+Me" alt="About Me" />
 </div>
 
-<p align="center">
+<p style="max-width: 600px; margin: 0 auto; text-align: justify;">
   Hey there! My name is <strong>vxyzview</strong>, and I'm a passionate developer with a deep fascination for low-level programming and system internals. I spend my time exploring the intricate world of kernel development, diving into system architecture, and understanding the core mechanics of Linux internals. My journey in programming is driven by curiosity about how things work beneath the surface, from hardware interactions to operating system fundamentals.
 </p>
 
@@ -30,7 +34,7 @@
   <em>Currently focusing on: <strong>Kernel Development</strong> • <strong>System Architecture</strong> • <strong>Linux Internals</strong></em>
 </p>
 
-<br>
+<br><br>
 
 <div align="center">
   <img src="https://img.shields.io/badge/Linux-0F172A?style=for-the-badge&logo=linux&logoColor=D4E5FE" />
@@ -41,7 +45,7 @@
   <img src="https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=D4E5FE" />
 </div>
 
-<br>
+<br><br>
 
 <div align="center">
   <a href="https://github.com/vxyzview/dotfiles">
@@ -49,7 +53,7 @@
   </a>
 </div>
 
-<br>
+<br><br>
 
 <div align="center">
   <a href="mailto:vxyzview@gmail.com">
@@ -58,6 +62,10 @@
   <a href="https://github.com/vxyzview?tab=repositories">
     <img src="https://img.shields.io/badge/Projects-0F172A?style=for-the-badge&logo=github&logoColor=D4E5FE" />
   </a>
+</div>
+
+<br>
+
 </div>
 
 <div align="center">
