@@ -20,15 +20,7 @@
   <img height="150" src="https://github-stats-alpha.vercel.app/api?username=vxyzview&cc=0F172A&tc=D4E5FE&ic=D4E5FE&bc=0F172A" alt="GitHub Stats" />
 </div>
 
-<br><br>
-
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&color=94A3B8&center=true&width=200&lines=About+Me" alt="About Me" />
-</div>
-
-<p style="max-width: 600px; margin: 0 auto; text-align: justify;">
-  Hey there! My name is <strong>vxyzview</strong>, and I'm a passionate developer with a deep fascination for low-level programming and system internals. I spend my time exploring the intricate world of kernel development, diving into system architecture, and understanding the core mechanics of Linux internals. My journey in programming is driven by curiosity about how things work beneath the surface, from hardware interactions to operating system fundamentals.
-</p>
+<br>
 
 <p align="center">
   <em>Currently focusing on: <strong>Kernel Development</strong> • <strong>System Architecture</strong> • <strong>Linux Internals</strong></em>
@@ -48,8 +40,8 @@
 <br><br>
 
 <div align="center">
-  <a href="https://github.com/vxyzview/dotfiles">
-    <img width="350" src="https://github-readme-stats.vercel.app/api/pin/?username=vxyzview&repo=dotfiles&theme=dark&bg_color=0F172A&title_color=D4E5FE&icon_color=94A3B8&text_color=94A3B8&border_color=1E293B" />
+  <a href="https://github.com/vxyzview/xyzvoid-kernel">
+    <img width="350" src="https://github-readme-stats.vercel.app/api/pin/?username=vxyzview&repo=xyzvoid-kernel&theme=dark&bg_color=0F172A&title_color=D4E5FE&icon_color=94A3B8&text_color=94A3B8&border_color=1E293B" />
   </a>
 </div>
 
