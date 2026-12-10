@@ -4,14 +4,14 @@
 
 **learning programmer · linux tinkerer**
 
-<sub>still figuring it out · x86_64 · no userspace, no problem</sub>
+`x86_64 · ARM · no userspace, no problem`
 
 </div>
 
 ```bash
 > whoami
 name   : vxyzview
-level  : beginner (and okay with it)
+level  : weaboo
 focus  : learning OS internals & systems
 arch   : x86_64 · ARM
 editor : neovim
@@ -19,9 +19,10 @@ editor : neovim
 
 ```bash
 > currently
-reading  : Linux kernel internals
+reading   : Linux kernel internals
 practicing: C · a bit of ASM
-env      : Arch Linux · Neovim · Git
+watching  : too much anime
+env       : Arch Linux · Neovim · Git
 ```
 
 ```bash
