@@ -2,29 +2,30 @@
 
 # vxyzview
 
-**kernel developer · systems programmer · linux internals**
+**learning programmer · linux tinkerer**
 
-<sub>x86_64 · ARM · no userspace, no problem</sub>
+<sub>still figuring it out · x86_64 · no userspace, no problem</sub>
 
 </div>
 
 ```bash
 > whoami
 name   : vxyzview
-focus  : OS internals & systems
+level  : beginner (and okay with it)
+focus  : learning OS internals & systems
 arch   : x86_64 · ARM
 editor : neovim
 ```
 
 ```bash
-> stack
-languages  : C · C++ · ASM · Rust · Python
-systems    : eBPF · QEMU · GDB · CMake · Linux kernel
-env        : Arch Linux · Neovim · Git · Docker
+> currently
+reading  : Linux kernel internals
+practicing: C · a bit of ASM
+env      : Arch Linux · Neovim · Git
 ```
 
 ```bash
 > now
-focused_on : kernel development · system architecture · linux internals
-status     : [ OK ] all systems nominal
+focused_on : getting better, one syscall at a time
+status     : [ .. ] compiling
 ```
