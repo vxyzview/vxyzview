@@ -11,9 +11,10 @@
 ---
 
 **focus** · OS internals & systems  
-**reading** · the Linux kernel, one rabbit hole at a time  
+**studying** · the Linux kernel, one rabbit hole at a time  
 **writing** · C, and a bit of assembly  
-**watching** · too much anime  
+**reading** · books, when the kernel docs run dry  
+**listening** · music, always  
 
 ---
 
