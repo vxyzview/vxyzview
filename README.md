@@ -12,8 +12,6 @@
   <em>Passionate about kernel development and system programming</em>
 </p>
 
-<br />
-
 <p align="center">
   <img src="https://img.shields.io/badge/OPEN%20TO-COLLABORATION-D4E5FE?style=for-the-badge&labelColor=0F172A&color=0F172A&logoColor=D4E5FE" />
   &nbsp;
@@ -70,6 +68,7 @@ quote    : "no userspace, no problem"
 <br />
 
 <p align="center">
+  <strong>Languages</strong><br /><br />
   <img src="https://img.shields.io/badge/C-Core-D4E5FE?style=for-the-badge&logo=c&logoColor=D4E5FE&labelColor=0F172A&color=0a1628" />
   <img src="https://img.shields.io/badge/C++-Systems-D4E5FE?style=for-the-badge&logo=cplusplus&logoColor=D4E5FE&labelColor=0F172A&color=0a1628" />
   <img src="https://img.shields.io/badge/Assembly-x86__64-D4E5FE?style=for-the-badge&logo=assemblyscript&logoColor=D4E5FE&labelColor=0F172A&color=0a1628" />
@@ -78,6 +77,7 @@ quote    : "no userspace, no problem"
 </p>
 
 <p align="center">
+  <strong>Kernel &amp; Systems</strong><br /><br />
   <img src="https://img.shields.io/badge/Linux%20Kernel-7.x-D4E5FE?style=for-the-badge&logo=linux&logoColor=D4E5FE&labelColor=0F172A&color=0a1628" />
   <img src="https://img.shields.io/badge/GDB-Debugger-D4E5FE?style=for-the-badge&logo=gnu&logoColor=D4E5FE&labelColor=0F172A&color=0a1628" />
   <img src="https://img.shields.io/badge/QEMU-Emulation-D4E5FE?style=for-the-badge&logo=qemu&logoColor=D4E5FE&labelColor=0F172A&color=0a1628" />
@@ -86,6 +86,7 @@ quote    : "no userspace, no problem"
 </p>
 
 <p align="center">
+  <strong>Environment</strong><br /><br />
   <img src="https://img.shields.io/badge/Arch%20Linux-btw-D4E5FE?style=for-the-badge&logo=archlinux&logoColor=D4E5FE&labelColor=0F172A&color=0a1628" />
   <img src="https://img.shields.io/badge/Neovim-Editor-D4E5FE?style=for-the-badge&logo=neovim&logoColor=D4E5FE&labelColor=0F172A&color=0a1628" />
   <img src="https://img.shields.io/badge/Git-VCS-D4E5FE?style=for-the-badge&logo=git&logoColor=D4E5FE&labelColor=0F172A&color=0a1628" />
@@ -127,12 +128,13 @@ quote    : "no userspace, no problem"
 <br />
 
 <p align="center">
-  <em>Currently focusing on: &nbsp;
-    <strong>Kernel Development</strong> &nbsp;•&nbsp;
-    <strong>System Architecture</strong> &nbsp;•&nbsp;
-    <strong>Linux Internals</strong>
-  </em>
+  <strong><code>&gt; now</code></strong>
 </p>
+
+```bash
+focused_on : Kernel Development · System Architecture · Linux Internals
+status     : [ OK ] all systems nominal
+```
 
 <br />
 
