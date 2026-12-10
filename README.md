@@ -2,31 +2,25 @@
 
 # vxyzview
 
-**learning programmer · linux tinkerer**
+<sub>learning programmer · linux tinkerer · weaboo</sub>
 
-`x86_64 · ARM · no userspace, no problem`
+<sub><code>x86_64</code> · <code>ARM</code> · <code>Arch Linux</code> · <code>Neovim</code></sub>
 
 </div>
 
-```bash
-> whoami
-name   : vxyzview
-level  : weaboo
-focus  : learning OS internals & systems
-arch   : x86_64 · ARM
-editor : neovim
-```
+---
 
-```bash
-> currently
-reading   : Linux kernel internals
-practicing: C · a bit of ASM
-watching  : too much anime
-env       : Arch Linux · Neovim · Git
-```
+**focus** · OS internals & systems  
+**reading** · the Linux kernel, one rabbit hole at a time  
+**writing** · C, and a bit of assembly  
+**watching** · too much anime  
 
-```bash
-> now
-focused_on : getting better, one syscall at a time
-status     : [ .. ] compiling
-```
+---
+
+<div align="center">
+
+<sub><em>no userspace, no problem</em></sub>
+
+<sub><code>[ .. ] compiling</code></sub>
+
+</div>
